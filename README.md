@@ -20,7 +20,7 @@ Uno sviluppatore C# e Python appassionato dall'Italia 🇮🇹
 - ✌️ My favourite languages are **C#**, **Python**, **Java/Kotlin**, **Rust**, **C**
 - 🌱 I'm learning **C**, **C++, Rust**
 - 🎮 300 Hypixel Bedwars Player - 25fs
-- 🗡️ 800M Networth Hypixel Skyblock Player - 25fs
+- 🗡️ 1B Networth Hypixel Skyblock Player - 25fs
 - 💬 Ask me anything about **C#**, **Python**, and **Minecraft Modding**
 - 📫 Discord: **85cs**
 - 🎶 Favourite music: ONE PUNCH - Aries / Escapism - RAYE / Vivarium - Ado
